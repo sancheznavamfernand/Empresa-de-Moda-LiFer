@@ -1,0 +1,73 @@
+/* a) Estilos generales */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Tipo de letra limpio */
+    margin: 0;                                 /* Elimina márgenes del navegador */
+    background-color: #f0f4f8;                 /* Fondo gris un toque azulado (más moderno) */
+    color: #1a2a3a;                            /* Texto azul oscuro profundo (mejor que el negro puro) */
+}
+
+/* b) Encabezado */
+header {
+    background-color: #0f2c59;                 /* Azul marino elegante y corporativo */
+    color: #ffffff;                            /* Texto blanco para alto contraste */
+    text-align: center;                        /* Centra el título de la escuela */
+    padding: 25px;                             /* Espacio interno un poco más amplio */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);     /* Sombra sutil para dar profundidad */
+}
+
+/* c) Menú de navegación (Lista) */
+nav ul {
+    list-style: none;                          /* Quita las viñetas */
+    padding: 0;                                /* Elimina espacios residuales */
+    margin-top: 15px;
+}
+
+/* d) Elementos del menú */
+nav ul li {
+    display: inline;                           /* Acomoda los botones horizontalmente */
+    margin: 0 20px;                            /* Espaciado lateral cómodo */
+}
+
+/* e) Enlaces del menú */
+nav ul li a {
+    text-decoration: none;                     /* Quita el subrayado tradicional */
+    color: #e0e6ed;                            /* Azul texturizado muy claro */
+    font-weight: bold;                         /* Texto en negrita */
+    transition: color 0.3s ease;               /* Hace que el cambio de color sea suave, no brusco */
+}
+
+/* f) Efecto hover (interacción al pasar el mouse) */
+nav ul li a:hover {
+    color: #00a8ff;                            /* Azul eléctrico brillante al pasar el cursor */
+}
+
+/* g) Secciones */
+section {
+    padding: 35px;                             /* Espacio interno generoso */
+    margin: 25px auto;                         /* Margen externo y centrado automático */
+    max-width: 900px;                          /* Evita que el texto se estire demasiado en pantallas grandes */
+    background-color: #ffffff;                 /* Fondo blanco para resaltar el contenido */
+    border-radius: 12px;                       /* Bordes redondeados más estéticos */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* Sombra suave para que "flote" sobre el fondo */
+}
+
+/* h) Títulos de las secciones */
+h1, h2 {
+    text-align: center;                        /* Centra los títulos */
+    color: #0f2c59;                            /* Mismo azul marino del encabezado para dar coherencia */
+}
+
+/* i) Lista ordenada */
+ol {
+    padding-left: 40px;                        /* Espacio reglamentario a la izquierda */
+    line-height: 1.6;                          /* Separa un poco los renglones para leer mejor */
+}
+
+/* j) Footer (pie de página) */
+footer {
+    background-color: #0a192f;                 /* Azul casi negro, muy profundo */
+    color: #8892b0;                            /* Texto gris azulado claro */
+    text-align: center;                        /* Contenido centrado */
+    padding: 20px;                             /* Espacio interno */
+    margin-top: 40px;                          /* Separa el pie de página de las secciones */
+}
